@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Inteligente para Calcular el Consumo de Agua</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <a href="../index.html"><button type="button">&#8592; Volver al menú</button></a>
+
+    <h1>Sistema Inteligente para Calcular el Consumo de Agua</h1>
+    <p>Estructuras Secuenciales - Ingresa los datos de tu familia para conocer el consumo de agua.</p>
+
+    <form id="formAgua">
+        <label for="personas">Número de personas en el hogar:</label><br>
+        <input type="number" id="personas" min="1" required><br><br>
+
+        <label for="litros">Litros consumidos por persona al día:</label><br>
+        <input type="number" id="litros" min="0" step="0.1" required><br><br>
+
+        <button type="submit">Calcular</button>
+    </form>
+
+    <section id="resultadoAgua"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>

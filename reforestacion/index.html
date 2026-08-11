@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Reforestación Comunitaria</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <a href="../index.html"><button type="button">&#8592; Volver al menú</button></a>
+
+    <h1>Simulador de Reforestación Comunitaria</h1>
+    <p>Estructuras Repetitivas - Simula cuántos árboles logrará sembrar una comunidad.</p>
+
+    <form id="formReforestacion">
+        <label for="voluntarios">Número de voluntarios:</label><br>
+        <input type="number" id="voluntarios" min="1" required><br><br>
+
+        <label for="arbolesPorVoluntario">Árboles que sembrará cada voluntario (separados por coma, ej: 12,10,15):</label><br>
+        <input type="text" id="arbolesPorVoluntario" placeholder="12,10,15" required><br><br>
+
+        <button type="submit">Simular Siembra</button>
+    </form>
+
+    <section id="resultadoReforestacion"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
